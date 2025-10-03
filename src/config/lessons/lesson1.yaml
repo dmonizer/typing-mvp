@@ -1,0 +1,26 @@
+id: lesson1
+title: "Home Row Basics"
+description: "Practice the home row keys: a s d f j k l ;"
+level: 1
+text: "asdf jkl; asdf jkl;"
+targetKeys:
+  - a
+  - s
+  - d
+  - f
+  - j
+  - k
+  - l
+  - ";"
+minAccuracy: 80
+unlockConditions: []
+fingerMapping:
+  a: left-pinky
+  s: left-ring
+  d: left-middle
+  f: left-index
+  j: right-index
+  k: right-middle
+  l: right-ring
+  ";": right-pinky
+

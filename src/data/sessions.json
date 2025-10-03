@@ -1,0 +1,11 @@
+[
+  {
+    "user": "Jack",
+    "lessonId": "lesson1",
+    "date": "2025-10-02T13:07:09.975Z",
+    "WPM": 25,
+    "CPM": 100,
+    "errors": 3,
+    "accuracy": 90
+  }
+]

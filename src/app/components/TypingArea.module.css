@@ -1,0 +1,19 @@
+.typingArea {
+  font-family: monospace;
+  font-size: 24px;
+}
+
+.lessonText .completed {
+  color: green;
+}
+
+.lessonText .current {
+  text-decoration: underline;
+}
+
+.hiddenInput {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
