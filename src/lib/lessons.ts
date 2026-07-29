@@ -28,7 +28,17 @@ export function loadLessons(): Lesson[] {
   return lessons;
 }
 
+// Get all lessons (async version for client-side)
+export async function getAllLessons(): Promise<Lesson[]> {
+  return loadLessons();
+}
+
 // Get lesson by ID
 export function getLessonById(id: string): Lesson | undefined {
   return loadLessons().find(l => l.id === id);
+}
+
+// Get lessons by level
+export function getLessonsByLevel(level: number): Lesson[] {
+  return loadLessons().filter(l => l.level === level);
 }

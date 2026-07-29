@@ -1,0 +1,62 @@
+id: lesson4
+title: "Common Words - Level 1"
+description: "Practice typing common everyday words"
+level: 2
+text: "the quick brown fox jumps over the lazy dog the and for are"
+minAccuracy: 85
+targetKeys:
+  - t
+  - h
+  - e
+  - q
+  - u
+  - i
+  - c
+  - k
+  - b
+  - r
+  - o
+  - w
+  - n
+  - f
+  - x
+  - j
+  - m
+  - p
+  - s
+  - v
+  - l
+  - z
+  - y
+  - d
+  - g
+  - a
+
+unlockConditions: []
+fingerMapping:
+  t: leftIndex
+  h: leftIndex
+  e: leftMiddle
+  q: leftPinky
+  u: rightIndex
+  i: rightMiddle
+  c: leftMiddle
+  k: rightMiddle
+  b: leftIndex
+  r: leftIndex
+  o: rightRing
+  w: leftRing
+  n: rightIndex
+  f: leftIndex
+  x: leftRing
+  j: rightIndex
+  m: rightIndex
+  p: rightPinky
+  s: leftRing
+  v: leftIndex
+  l: rightRing
+  z: leftPinky
+  y: rightIndex
+  d: leftMiddle
+  g: leftIndex
+  a: leftPinky

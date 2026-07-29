@@ -15,12 +15,12 @@ targetKeys:
 minAccuracy: 80
 unlockConditions: []
 fingerMapping:
-  a: left-pinky
-  s: left-ring
-  d: left-middle
-  f: left-index
-  j: right-index
-  k: right-middle
-  l: right-ring
-  ";": right-pinky
+  a: leftPinky
+  s: leftRing
+  d: leftMiddle
+  f: leftIndex
+  j: rightIndex
+  k: rightMiddle
+  l: rightRing
+  ";": rightPinky
 

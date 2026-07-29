@@ -1,0 +1,30 @@
+id: lesson2
+title: "Basic Words"
+description: "Practice typing simple three-letter words using different fingers"
+level: 2
+text: "cat dog run sun fun cat dog run fun"
+targetKeys:
+  - c
+  - a
+  - t
+  - d
+  - o
+  - g
+  - r
+  - u
+  - n
+  - f
+minAccuracy: 85
+unlockConditions:
+  - lesson1
+fingerMapping:
+  c: leftMiddle
+  a: leftPinky
+  t: leftIndex
+  d: leftMiddle
+  o: rightRing
+  g: leftIndex
+  r: leftIndex
+  u: rightIndex
+  n: rightIndex
+  f: leftIndex

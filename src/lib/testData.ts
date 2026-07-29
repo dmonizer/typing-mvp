@@ -1,7 +1,20 @@
 import { addUser, getUsers, addSession, getSessions, setProgress, getProgress } from './data';
-import { User, Session, Progress } from '../types/data';
+import { User, Session, Progress, UserSettings } from '../types/data';
 
-const user: User = { name: 'Jack', createdAt: new Date().toISOString() };
+const defaultSettings: UserSettings = {
+  sound: {
+    enabled: true,
+    volume: 0.7,
+    muteOnError: false,
+    keypressVariation: 'medium'
+  }
+};
+
+const user: User = {
+  name: 'Jack',
+  createdAt: new Date().toISOString(),
+  settings: defaultSettings
+};
 addUser(user);
 
 console.log('Users:', getUsers());

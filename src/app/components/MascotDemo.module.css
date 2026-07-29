@@ -1,0 +1,228 @@
+.demoContainer {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Inter', sans-serif;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.controls {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.controls h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.controls p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin: 0 0 2rem 0;
+}
+
+.stateControls h3,
+.positionSelector h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.stateButton {
+  padding: 0.75rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #374151;
+}
+
+.stateButton:hover {
+  border-color: #667eea;
+  background: #f3f4f6;
+  transform: translateY(-1px);
+}
+
+.stateButton.active {
+  border-color: #667eea;
+  background: #667eea;
+  color: white;
+}
+
+.navigation {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.navButton {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navButton:hover {
+  background: #5a6fd8;
+  transform: translateY(-1px);
+}
+
+.positionSelect {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+}
+
+.autoCycle {
+  margin: 1.5rem 0;
+}
+
+.checkbox {
+  margin-right: 0.5rem;
+}
+
+.metricsDisplay {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.metric span {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.metric strong {
+  font-size: 1.25rem;
+  color: #374151;
+  font-weight: 700;
+}
+
+.description {
+  background: #fef3c7;
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 4px solid #f59e0b;
+}
+
+.description h4 {
+  margin: 0 0 0.5rem 0;
+  color: #92400e;
+}
+
+.description p {
+  margin: 0;
+  color: #78350f;
+  line-height: 1.5;
+}
+
+.mascotArea {
+  position: relative;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.typingPlaceholder {
+  width: 100%;
+  max-width: 600px;
+}
+
+.textLines {
+  margin-bottom: 2rem;
+}
+
+.line {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #374151;
+  margin: 0.5rem 0;
+  text-align: center;
+  opacity: 0.8;
+}
+
+.keyboard {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f3f4f6;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .demoContainer {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .controls {
+    padding: 1.5rem;
+  }
+
+  .controls h1 {
+    font-size: 1.5rem;
+  }
+
+  .buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .demoContainer {
+    padding: 0.5rem;
+  }
+
+  .controls,
+  .mascotArea {
+    padding: 1rem;
+  }
+}

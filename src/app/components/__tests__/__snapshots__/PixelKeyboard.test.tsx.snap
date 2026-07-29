@@ -1,0 +1,3675 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`PixelKeyboard Component Snapshots matches snapshot for default state 1`] = `
+<div>
+  <div
+    aria-label="Virtual keyboard with finger mapping"
+    class="visual-keyboard mx-auto"
+    role="region"
+  >
+    <div
+      aria-live="polite"
+      class="text-center space-y-3 mb-6"
+      role="status"
+    >
+      <div
+        class="bg-yellow-100 border-4 border-yellow-400 rounded-xl p-4 shadow-lg"
+      >
+        <div
+          class="text-yellow-800 font-bold text-2xl mb-2"
+        >
+          🎯 Next Character: "
+          h
+          "
+        </div>
+        <div
+          class="text-yellow-700 text-lg"
+        >
+          Use your 
+          <span
+            class="font-bold text-yellow-900 text-xl"
+          >
+            Right Index
+             
+            👍
+          </span>
+        </div>
+      </div>
+      <div
+        class="bg-blue-100 border-2 border-blue-300 rounded-lg p-3 shadow"
+      >
+        <div
+          class="text-blue-700 text-sm"
+        >
+          Coming up: "
+          e
+          " with 
+          <span
+            class="font-semibold"
+          >
+            Left Middle
+            👍
+          </span>
+        </div>
+      </div>
+      <div
+        class="bg-green-100 border-2 border-green-300 rounded-lg p-3 text-sm text-green-700"
+      >
+        💡 
+        <strong>
+          Home row:
+        </strong>
+         Keys A, S, D, F, J, K, L show your finger placement
+      </div>
+    </div>
+    <div
+      class="keyboard-legend mb-4"
+    >
+      <h3
+        class="col-span-full text-center font-bold text-sm mb-2 text-gray-700"
+      >
+        Active Fingers 🎯
+      </h3>
+      <div
+        class="legend-item "
+        data-testid="legend-leftPinky"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-pink-700 font-semibold"
+        >
+          🤏
+           
+          LP
+           - 
+          Left Pinky
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-leftRing"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-purple-700 font-semibold"
+        >
+          💍
+           
+          LR
+           - 
+          Left Ring
+        </span>
+      </div>
+      <div
+        class="legend-item key-current"
+        data-testid="legend-leftMiddle"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-blue-700 font-semibold"
+        >
+          🖕
+           
+          LM
+           - 
+          Left Middle
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-leftIndex"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-green-700 font-semibold"
+        >
+          👆
+           
+          LI
+           - 
+          Left Index
+        </span>
+      </div>
+      <div
+        class="legend-item key-current"
+        data-testid="legend-rightIndex"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-yellow-700 font-semibold"
+        >
+          👆
+           
+          RI
+           - 
+          Right Index
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-rightMiddle"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-orange-700 font-semibold"
+        >
+          ✌️
+           
+          RM
+           - 
+          Right Middle
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-rightRing"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-red-700 font-semibold"
+        >
+          🤘
+           
+          RR
+           - 
+          Right Ring
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-rightPinky"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-rose-700 font-semibold"
+        >
+          🤏
+           
+          RP
+           - 
+          Right Pinky
+        </span>
+      </div>
+      <div
+        class="legend-item "
+        data-testid="legend-thumbs"
+      >
+        <div
+          class="legend-color"
+        />
+        <span
+          class="text-gray-700 font-semibold"
+        >
+          👍
+           
+          TH
+           - 
+          Thumbs
+        </span>
+      </div>
+    </div>
+    <div
+      class="keyboard-container"
+      role="grid"
+    >
+      <div
+        aria-label="function keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Escape - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="escape"
+          data-status="pending"
+          data-testid="key-escape"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ESC
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F1 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f1"
+          data-status="pending"
+          data-testid="key-f1"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F1
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F2 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f2"
+          data-status="pending"
+          data-testid="key-f2"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F2
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F3 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f3"
+          data-status="pending"
+          data-testid="key-f3"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F3
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F4 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f4"
+          data-status="pending"
+          data-testid="key-f4"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F4
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F5 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="f5"
+          data-status="pending"
+          data-testid="key-f5"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F5
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F6 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="f6"
+          data-status="pending"
+          data-testid="key-f6"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F6
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F7 - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="f7"
+          data-status="pending"
+          data-testid="key-f7"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F7
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-f7"
+          />
+        </button>
+        <button
+          aria-label="Key F8 - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="f8"
+          data-status="pending"
+          data-testid="key-f8"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F8
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-f8"
+          />
+        </button>
+        <button
+          aria-label="Key F9 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="f9"
+          data-status="pending"
+          data-testid="key-f9"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F9
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F10 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="f10"
+          data-status="pending"
+          data-testid="key-f10"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F10
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F11 - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="f11"
+          data-status="pending"
+          data-testid="key-f11"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F11
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-f11"
+          />
+        </button>
+        <button
+          aria-label="Key F12 - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="f12"
+          data-status="pending"
+          data-testid="key-f12"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F12
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-f12"
+          />
+        </button>
+        <button
+          aria-label="Key Delete - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="delete"
+          data-status="pending"
+          data-testid="key-delete"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              DEL
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="number keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key ~ - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="~"
+          data-status="pending"
+          data-testid="key-~"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ~
+            </span>
+            <span
+              class="key-subtext"
+            >
+              \`
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 1 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="1"
+          data-status="pending"
+          data-testid="key-1"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              1
+            </span>
+            <span
+              class="key-subtext"
+            >
+              !
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 2 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="2"
+          data-status="pending"
+          data-testid="key-2"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              2
+            </span>
+            <span
+              class="key-subtext"
+            >
+              @
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 3 - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="3"
+          data-status="pending"
+          data-testid="key-3"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              3
+            </span>
+            <span
+              class="key-subtext"
+            >
+              #
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-3"
+          />
+        </button>
+        <button
+          aria-label="Key 4 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="4"
+          data-status="pending"
+          data-testid="key-4"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              4
+            </span>
+            <span
+              class="key-subtext"
+            >
+              $
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 5 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="5"
+          data-status="pending"
+          data-testid="key-5"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              5
+            </span>
+            <span
+              class="key-subtext"
+            >
+              %
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 6 - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="6"
+          data-status="pending"
+          data-testid="key-6"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              6
+            </span>
+            <span
+              class="key-subtext"
+            >
+              ^
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-6"
+          />
+        </button>
+        <button
+          aria-label="Key 7 - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="7"
+          data-status="pending"
+          data-testid="key-7"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              7
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-7"
+          />
+        </button>
+        <button
+          aria-label="Key 8 - use Right Middle"
+          class="pixeled-key finger-right-middle"
+          data-finger="rightMiddle"
+          data-key="8"
+          data-status="pending"
+          data-testid="key-8"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              8
+            </span>
+            <span
+              class="key-subtext"
+            >
+              *
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 9 - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="9"
+          data-status="pending"
+          data-testid="key-9"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              9
+            </span>
+            <span
+              class="key-subtext"
+            >
+              (
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 0 - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="0"
+          data-status="pending"
+          data-testid="key-0"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              0
+            </span>
+            <span
+              class="key-subtext"
+            >
+              )
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key - - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="-"
+          data-status="pending"
+          data-testid="key--"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              -
+            </span>
+            <span
+              class="key-subtext"
+            >
+              _
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key = - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="="
+          data-status="pending"
+          data-testid="key-="
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              =
+            </span>
+            <span
+              class="key-subtext"
+            >
+              +
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Backspace - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="backspace"
+          data-status="pending"
+          data-testid="key-backspace"
+          style="width: 99px; min-width: 99px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ←
+            </span>
+            <span
+              class="key-subtext"
+            >
+              Back
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="top keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Tab - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="tab"
+          data-status="pending"
+          data-testid="key-tab"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Tab
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key q - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="q"
+          data-status="pending"
+          data-testid="key-q"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Q
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key w - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="w"
+          data-status="pending"
+          data-testid="key-w"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              W
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key e - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle key-next"
+          data-finger="leftMiddle"
+          data-key="e"
+          data-status="next"
+          data-testid="key-e"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              E
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-e"
+          />
+        </button>
+        <button
+          aria-label="Key r - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="r"
+          data-status="pending"
+          data-testid="key-r"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              R
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key t - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="t"
+          data-status="pending"
+          data-testid="key-t"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              T
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key y - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="y"
+          data-status="pending"
+          data-testid="key-y"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Y
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-y"
+          />
+        </button>
+        <button
+          aria-label="Key u - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="u"
+          data-status="pending"
+          data-testid="key-u"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              U
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-u"
+          />
+        </button>
+        <button
+          aria-label="Key i - use Right Middle"
+          class="pixeled-key finger-right-middle"
+          data-finger="rightMiddle"
+          data-key="i"
+          data-status="pending"
+          data-testid="key-i"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              I
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key o - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="o"
+          data-status="pending"
+          data-testid="key-o"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              O
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key p - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="p"
+          data-status="pending"
+          data-testid="key-p"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              P
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key [ - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="["
+          data-status="pending"
+          data-testid="key-["
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              [
+            </span>
+            <span
+              class="key-subtext"
+            >
+              {
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ] - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="]"
+          data-status="pending"
+          data-testid="key-]"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ]
+            </span>
+            <span
+              class="key-subtext"
+            >
+              }
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key \\ - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="\\"
+          data-status="pending"
+          data-testid="key-\\"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              \\
+            </span>
+            <span
+              class="key-subtext"
+            >
+              |
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="home keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key CapsLock - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="capslock"
+          data-status="pending"
+          data-testid="key-capslock"
+          style="width: 86.25px; min-width: 86.25px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Caps
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key a - use Left Pinky"
+          class="pixeled-key finger-left-pinky home-row"
+          data-finger="leftPinky"
+          data-key="a"
+          data-status="home-row"
+          data-testid="key-a"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              A
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key s - use Left Ring"
+          class="pixeled-key finger-left-ring home-row"
+          data-finger="leftRing"
+          data-key="s"
+          data-status="home-row"
+          data-testid="key-s"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              S
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key d - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle home-row"
+          data-finger="leftMiddle"
+          data-key="d"
+          data-status="home-row"
+          data-testid="key-d"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              D
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-d"
+          />
+        </button>
+        <button
+          aria-label="Key f - use Left Index"
+          class="pixeled-key finger-left-index home-row"
+          data-finger="leftIndex"
+          data-key="f"
+          data-status="home-row"
+          data-testid="key-f"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key g - use Left Index"
+          class="pixeled-key finger-left-index home-row"
+          data-finger="leftIndex"
+          data-key="g"
+          data-status="home-row"
+          data-testid="key-g"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              G
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key h - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index key-current"
+          data-finger="rightIndex"
+          data-key="h"
+          data-status="current"
+          data-testid="key-h"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              H
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-h"
+          />
+        </button>
+        <button
+          aria-label="Key j - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index home-row"
+          data-finger="rightIndex"
+          data-key="j"
+          data-status="home-row"
+          data-testid="key-j"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              J
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-j"
+          />
+        </button>
+        <button
+          aria-label="Key k - use Right Middle"
+          class="pixeled-key finger-right-middle home-row"
+          data-finger="rightMiddle"
+          data-key="k"
+          data-status="home-row"
+          data-testid="key-k"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              K
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key l - use Right Ring"
+          class="pixeled-key finger-right-ring home-row"
+          data-finger="rightRing"
+          data-key="l"
+          data-status="home-row"
+          data-testid="key-l"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              L
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ; - use Right Pinky"
+          class="pixeled-key finger-right-pinky home-row"
+          data-finger="rightPinky"
+          data-key=";"
+          data-status="home-row"
+          data-testid="key-;"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ;
+            </span>
+            <span
+              class="key-subtext"
+            >
+              :
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ' - use Right Pinky"
+          class="pixeled-key finger-right-pinky home-row"
+          data-finger="rightPinky"
+          data-key="'"
+          data-status="home-row"
+          data-testid="key-'"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              '
+            </span>
+            <span
+              class="key-subtext"
+            >
+              "
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Enter - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="enter"
+          data-status="pending"
+          data-testid="key-enter"
+          style="width: 111.75px; min-width: 111.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ↵
+            </span>
+            <span
+              class="key-subtext"
+            >
+              Enter
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="bottom keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Shift - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="shift"
+          data-status="pending"
+          data-testid="key-shift"
+          style="width: 111.75px; min-width: 111.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Shift
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key z - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="z"
+          data-status="pending"
+          data-testid="key-z"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Z
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key x - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="x"
+          data-status="pending"
+          data-testid="key-x"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              X
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key c - use Left Middle - ACTIVE FINGER"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="c"
+          data-status="pending"
+          data-testid="key-c"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              C
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-c"
+          />
+        </button>
+        <button
+          aria-label="Key v - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="v"
+          data-status="pending"
+          data-testid="key-v"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              V
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key b - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="b"
+          data-status="pending"
+          data-testid="key-b"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              B
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key n - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="n"
+          data-status="pending"
+          data-testid="key-n"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              N
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-n"
+          />
+        </button>
+        <button
+          aria-label="Key m - use Right Index - ACTIVE FINGER"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="m"
+          data-status="pending"
+          data-testid="key-m"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              M
+            </span>
+          </div>
+          <div
+            aria-hidden="true"
+            class="finger-indicator"
+            data-testid="finger-indicator-m"
+          />
+        </button>
+        <button
+          aria-label="Key , - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key=","
+          data-status="pending"
+          data-testid="key-,"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ,
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &lt;
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key . - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="."
+          data-status="pending"
+          data-testid="key-."
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              .
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &gt;
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key / - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="/"
+          data-status="pending"
+          data-testid="key-/"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              /
+            </span>
+            <span
+              class="key-subtext"
+            >
+              ?
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Shift - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="shift"
+          data-status="pending"
+          data-testid="key-shift"
+          style="width: 137.25px; min-width: 137.25px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Shift
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="space keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Control - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="control"
+          data-status="pending"
+          data-testid="key-control"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Ctrl
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Meta - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="meta"
+          data-status="pending"
+          data-testid="key-meta"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Win
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Alt - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="alt"
+          data-status="pending"
+          data-testid="key-alt"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Alt
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Space - use Thumbs"
+          class="pixeled-key finger-thumbs"
+          data-finger="thumbs"
+          data-key="space"
+          data-status="pending"
+          data-testid="key-space"
+          style="width: 315.75px; min-width: 315.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Space
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Alt - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="alt"
+          data-status="pending"
+          data-testid="key-alt"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Alt
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Control - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="control"
+          data-status="pending"
+          data-testid="key-control"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Ctrl
+            </span>
+          </div>
+        </button>
+      </div>
+    </div>
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      class="sr-only"
+    >
+      <span>
+        Current typing character: 
+        h
+      </span>
+      <span>
+        Press 
+        h
+         with your 
+        Right Index
+      </span>
+      <span>
+        Next character after that is 
+        e
+         with 
+        Left Middle
+      </span>
+    </div>
+    <div
+      class="text-center mt-4"
+    >
+      <button
+        aria-label="Hide typing hints"
+        class="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm transition-colors"
+        type="button"
+      >
+        🎮 Hide
+         Hints
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PixelKeyboard Component Snapshots matches snapshot with hidden legends 1`] = `
+<div>
+  <div
+    aria-label="Virtual keyboard with finger mapping"
+    class="visual-keyboard mx-auto"
+    role="region"
+  >
+    <div
+      aria-live="polite"
+      class="text-center space-y-3 mb-6"
+      role="status"
+    >
+      <div
+        class="bg-yellow-100 border-4 border-yellow-400 rounded-xl p-4 shadow-lg"
+      >
+        <div
+          class="text-yellow-800 font-bold text-2xl mb-2"
+        >
+          🎯 Next Character: "
+          h
+          "
+        </div>
+        <div
+          class="text-yellow-700 text-lg"
+        >
+          Use your 
+          <span
+            class="font-bold text-yellow-900 text-xl"
+          >
+            Right Index
+             
+            👍
+          </span>
+        </div>
+      </div>
+      <div
+        class="bg-blue-100 border-2 border-blue-300 rounded-lg p-3 shadow"
+      >
+        <div
+          class="text-blue-700 text-sm"
+        >
+          Coming up: "
+          e
+          " with 
+          <span
+            class="font-semibold"
+          >
+            Left Middle
+            👍
+          </span>
+        </div>
+      </div>
+      <div
+        class="bg-green-100 border-2 border-green-300 rounded-lg p-3 text-sm text-green-700"
+      >
+        💡 
+        <strong>
+          Home row:
+        </strong>
+         Keys A, S, D, F, J, K, L show your finger placement
+      </div>
+    </div>
+    <div
+      class="keyboard-container"
+      role="grid"
+    >
+      <div
+        aria-label="function keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Escape - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="escape"
+          data-status="pending"
+          data-testid="key-escape"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ESC
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F1 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f1"
+          data-status="pending"
+          data-testid="key-f1"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F1
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F2 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f2"
+          data-status="pending"
+          data-testid="key-f2"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F2
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F3 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f3"
+          data-status="pending"
+          data-testid="key-f3"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F3
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F4 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="f4"
+          data-status="pending"
+          data-testid="key-f4"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F4
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F5 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="f5"
+          data-status="pending"
+          data-testid="key-f5"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F5
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F6 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="f6"
+          data-status="pending"
+          data-testid="key-f6"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F6
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F7 - use Left Middle"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="f7"
+          data-status="pending"
+          data-testid="key-f7"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F7
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F8 - use Left Middle"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="f8"
+          data-status="pending"
+          data-testid="key-f8"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F8
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F9 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="f9"
+          data-status="pending"
+          data-testid="key-f9"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F9
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F10 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="f10"
+          data-status="pending"
+          data-testid="key-f10"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F10
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F11 - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="f11"
+          data-status="pending"
+          data-testid="key-f11"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F11
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key F12 - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="f12"
+          data-status="pending"
+          data-testid="key-f12"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F12
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Delete - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="delete"
+          data-status="pending"
+          data-testid="key-delete"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              DEL
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="number keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key ~ - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="~"
+          data-status="pending"
+          data-testid="key-~"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ~
+            </span>
+            <span
+              class="key-subtext"
+            >
+              \`
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 1 - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="1"
+          data-status="pending"
+          data-testid="key-1"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              1
+            </span>
+            <span
+              class="key-subtext"
+            >
+              !
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 2 - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="2"
+          data-status="pending"
+          data-testid="key-2"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              2
+            </span>
+            <span
+              class="key-subtext"
+            >
+              @
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 3 - use Left Middle"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="3"
+          data-status="pending"
+          data-testid="key-3"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              3
+            </span>
+            <span
+              class="key-subtext"
+            >
+              #
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 4 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="4"
+          data-status="pending"
+          data-testid="key-4"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              4
+            </span>
+            <span
+              class="key-subtext"
+            >
+              $
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 5 - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="5"
+          data-status="pending"
+          data-testid="key-5"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              5
+            </span>
+            <span
+              class="key-subtext"
+            >
+              %
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 6 - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="6"
+          data-status="pending"
+          data-testid="key-6"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              6
+            </span>
+            <span
+              class="key-subtext"
+            >
+              ^
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 7 - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="7"
+          data-status="pending"
+          data-testid="key-7"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              7
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 8 - use Right Middle"
+          class="pixeled-key finger-right-middle"
+          data-finger="rightMiddle"
+          data-key="8"
+          data-status="pending"
+          data-testid="key-8"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              8
+            </span>
+            <span
+              class="key-subtext"
+            >
+              *
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 9 - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="9"
+          data-status="pending"
+          data-testid="key-9"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              9
+            </span>
+            <span
+              class="key-subtext"
+            >
+              (
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key 0 - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="0"
+          data-status="pending"
+          data-testid="key-0"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              0
+            </span>
+            <span
+              class="key-subtext"
+            >
+              )
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key - - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="-"
+          data-status="pending"
+          data-testid="key--"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              -
+            </span>
+            <span
+              class="key-subtext"
+            >
+              _
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key = - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="="
+          data-status="pending"
+          data-testid="key-="
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              =
+            </span>
+            <span
+              class="key-subtext"
+            >
+              +
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Backspace - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="backspace"
+          data-status="pending"
+          data-testid="key-backspace"
+          style="width: 99px; min-width: 99px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ←
+            </span>
+            <span
+              class="key-subtext"
+            >
+              Back
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="top keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Tab - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="tab"
+          data-status="pending"
+          data-testid="key-tab"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Tab
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key q - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="q"
+          data-status="pending"
+          data-testid="key-q"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Q
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key w - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="w"
+          data-status="pending"
+          data-testid="key-w"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              W
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key e - use Left Middle"
+          class="pixeled-key finger-left-middle key-next"
+          data-finger="leftMiddle"
+          data-key="e"
+          data-status="next"
+          data-testid="key-e"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              E
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key r - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="r"
+          data-status="pending"
+          data-testid="key-r"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              R
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key t - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="t"
+          data-status="pending"
+          data-testid="key-t"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              T
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key y - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="y"
+          data-status="pending"
+          data-testid="key-y"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Y
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key u - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="u"
+          data-status="pending"
+          data-testid="key-u"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              U
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key i - use Right Middle"
+          class="pixeled-key finger-right-middle"
+          data-finger="rightMiddle"
+          data-key="i"
+          data-status="pending"
+          data-testid="key-i"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              I
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key o - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="o"
+          data-status="pending"
+          data-testid="key-o"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              O
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key p - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="p"
+          data-status="pending"
+          data-testid="key-p"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              P
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key [ - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="["
+          data-status="pending"
+          data-testid="key-["
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              [
+            </span>
+            <span
+              class="key-subtext"
+            >
+              {
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ] - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="]"
+          data-status="pending"
+          data-testid="key-]"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ]
+            </span>
+            <span
+              class="key-subtext"
+            >
+              }
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key \\ - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="\\"
+          data-status="pending"
+          data-testid="key-\\"
+          style="width: 73.5px; min-width: 73.5px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              \\
+            </span>
+            <span
+              class="key-subtext"
+            >
+              |
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="home keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key CapsLock - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="capslock"
+          data-status="pending"
+          data-testid="key-capslock"
+          style="width: 86.25px; min-width: 86.25px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Caps
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key a - use Left Pinky"
+          class="pixeled-key finger-left-pinky home-row"
+          data-finger="leftPinky"
+          data-key="a"
+          data-status="home-row"
+          data-testid="key-a"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              A
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key s - use Left Ring"
+          class="pixeled-key finger-left-ring home-row"
+          data-finger="leftRing"
+          data-key="s"
+          data-status="home-row"
+          data-testid="key-s"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              S
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key d - use Left Middle"
+          class="pixeled-key finger-left-middle home-row"
+          data-finger="leftMiddle"
+          data-key="d"
+          data-status="home-row"
+          data-testid="key-d"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              D
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key f - use Left Index"
+          class="pixeled-key finger-left-index home-row"
+          data-finger="leftIndex"
+          data-key="f"
+          data-status="home-row"
+          data-testid="key-f"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              F
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key g - use Left Index"
+          class="pixeled-key finger-left-index home-row"
+          data-finger="leftIndex"
+          data-key="g"
+          data-status="home-row"
+          data-testid="key-g"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              G
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key h - use Right Index"
+          class="pixeled-key finger-right-index key-current"
+          data-finger="rightIndex"
+          data-key="h"
+          data-status="current"
+          data-testid="key-h"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              H
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key j - use Right Index"
+          class="pixeled-key finger-right-index home-row"
+          data-finger="rightIndex"
+          data-key="j"
+          data-status="home-row"
+          data-testid="key-j"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              J
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key k - use Right Middle"
+          class="pixeled-key finger-right-middle home-row"
+          data-finger="rightMiddle"
+          data-key="k"
+          data-status="home-row"
+          data-testid="key-k"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              K
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key l - use Right Ring"
+          class="pixeled-key finger-right-ring home-row"
+          data-finger="rightRing"
+          data-key="l"
+          data-status="home-row"
+          data-testid="key-l"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              L
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ; - use Right Pinky"
+          class="pixeled-key finger-right-pinky home-row"
+          data-finger="rightPinky"
+          data-key=";"
+          data-status="home-row"
+          data-testid="key-;"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ;
+            </span>
+            <span
+              class="key-subtext"
+            >
+              :
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key ' - use Right Pinky"
+          class="pixeled-key finger-right-pinky home-row"
+          data-finger="rightPinky"
+          data-key="'"
+          data-status="home-row"
+          data-testid="key-'"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              '
+            </span>
+            <span
+              class="key-subtext"
+            >
+              "
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Enter - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="enter"
+          data-status="pending"
+          data-testid="key-enter"
+          style="width: 111.75px; min-width: 111.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ↵
+            </span>
+            <span
+              class="key-subtext"
+            >
+              Enter
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="bottom keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Shift - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="shift"
+          data-status="pending"
+          data-testid="key-shift"
+          style="width: 111.75px; min-width: 111.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Shift
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key z - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="z"
+          data-status="pending"
+          data-testid="key-z"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Z
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key x - use Left Ring"
+          class="pixeled-key finger-left-ring"
+          data-finger="leftRing"
+          data-key="x"
+          data-status="pending"
+          data-testid="key-x"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              X
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key c - use Left Middle"
+          class="pixeled-key finger-left-middle"
+          data-finger="leftMiddle"
+          data-key="c"
+          data-status="pending"
+          data-testid="key-c"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              C
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key v - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="v"
+          data-status="pending"
+          data-testid="key-v"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              V
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key b - use Left Index"
+          class="pixeled-key finger-left-index"
+          data-finger="leftIndex"
+          data-key="b"
+          data-status="pending"
+          data-testid="key-b"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              B
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key n - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="n"
+          data-status="pending"
+          data-testid="key-n"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              N
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key m - use Right Index"
+          class="pixeled-key finger-right-index"
+          data-finger="rightIndex"
+          data-key="m"
+          data-status="pending"
+          data-testid="key-m"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              M
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key , - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key=","
+          data-status="pending"
+          data-testid="key-,"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              ,
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &lt;
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key . - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="."
+          data-status="pending"
+          data-testid="key-."
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              .
+            </span>
+            <span
+              class="key-subtext"
+            >
+              &gt;
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key / - use Right Ring"
+          class="pixeled-key finger-right-ring"
+          data-finger="rightRing"
+          data-key="/"
+          data-status="pending"
+          data-testid="key-/"
+          style="width: 48px; min-width: 48px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              /
+            </span>
+            <span
+              class="key-subtext"
+            >
+              ?
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Shift - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="shift"
+          data-status="pending"
+          data-testid="key-shift"
+          style="width: 137.25px; min-width: 137.25px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Shift
+            </span>
+          </div>
+        </button>
+      </div>
+      <div
+        aria-label="space keyboard row"
+        class="keyboard-row"
+        role="row"
+      >
+        <button
+          aria-label="Key Control - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="control"
+          data-status="pending"
+          data-testid="key-control"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Ctrl
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Meta - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="meta"
+          data-status="pending"
+          data-testid="key-meta"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Win
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Alt - use Left Pinky"
+          class="pixeled-key finger-left-pinky"
+          data-finger="leftPinky"
+          data-key="alt"
+          data-status="pending"
+          data-testid="key-alt"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Alt
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Space - use Thumbs"
+          class="pixeled-key finger-thumbs"
+          data-finger="thumbs"
+          data-key="space"
+          data-status="pending"
+          data-testid="key-space"
+          style="width: 315.75px; min-width: 315.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Space
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Alt - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="alt"
+          data-status="pending"
+          data-testid="key-alt"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Alt
+            </span>
+          </div>
+        </button>
+        <button
+          aria-label="Key Control - use Right Pinky"
+          class="pixeled-key finger-right-pinky"
+          data-finger="rightPinky"
+          data-key="control"
+          data-status="pending"
+          data-testid="key-control"
+          style="width: 60.75px; min-width: 60.75px;"
+          type="button"
+        >
+          <div
+            class="flex flex-col items-center justify-center space-y-0.5"
+          >
+            <span
+              class="key-label"
+            >
+              Ctrl
+            </span>
+          </div>
+        </button>
+      </div>
+    </div>
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      class="sr-only"
+    >
+      <span>
+        Current typing character: 
+        h
+      </span>
+      <span>
+        Press 
+        h
+         with your 
+        Right Index
+      </span>
+      <span>
+        Next character after that is 
+        e
+         with 
+        Left Middle
+      </span>
+    </div>
+    <div
+      class="text-center mt-4"
+    >
+      <button
+        aria-label="Hide typing hints"
+        class="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm transition-colors"
+        type="button"
+      >
+        🎮 Hide
+         Hints
+      </button>
+    </div>
+  </div>
+</div>
+`;

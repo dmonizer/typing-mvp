@@ -1,0 +1,39 @@
+id: lesson3
+title: "Top Row Practice"
+description: "Master the top row keys: q w e r t y u i o p"
+level: 2
+
+# Text that defines what the user will type
+text: "qwertyuiop qwertyuiop type faster"
+
+# Which keys to focus on (subarray of text keys)
+targetKeys:
+  - q
+  - w
+  - e
+  - r
+  - t
+  - y
+  - u
+  - i
+  - o
+  - p
+
+# Minimum accuracy required (%) to pass the lesson
+minAccuracy: 85
+
+# Conditions to unlock (empty = always unlocked)
+unlockConditions: []
+
+# Finger mapping for each key in the lesson
+fingerMapping:
+  q: leftPinky
+  w: leftRing
+  e: leftMiddle
+  r: leftIndex
+  t: leftIndex
+  y: rightIndex
+  u: rightIndex
+  i: rightMiddle
+  o: rightRing
+  p: rightPinky
